@@ -203,11 +203,11 @@ Tests: 33 of 33 pass (`data/test_results.csv`). Every number in this README is f
 
 ## Why I built this
 
-As a reserving analyst I ran IBNR for health, motor and non-motor books. I built the triangles in R and passed the IFRS 17 inputs on to the calculation engine. Health is the class where the reserve depends most on how fast claims get paid. The claims are short tail, so the reserve looks simple. But there are no case reserves, and what you owe at month end is mostly invoices waiting to be paid and claims that have not arrived yet.
+Health is the class where the reserve depends most on how fast claims get paid. The claims are short tail, so the reserve looks simple. But there are no case reserves, and what you owe at month end is mostly invoices waiting to be paid and claims that have not arrived yet.
 
 That is the question behind this lab. If payments slow down for a few months, because of a backlog, a system change or a dispute with a provider, a paid chain ladder reads it as fewer claims. I wanted to measure what that costs, which of the usual fixes work, and what an analyst should watch before the reserve moves. The result I did not expect: excluding the slowed months barely helps.
 
-I built it on synthetic data so every number can be shared, and in R because that is where I did this work. The IFRS 17 page stops at the inputs a calculation engine needs: the cash flows, the discount curve and the risk adjustment.
+I built it on synthetic data so every number can be shared, and in R with the ChainLadder package. The IFRS 17 page stops at the inputs a calculation engine needs: the cash flows, the discount curve and the risk adjustment.
 
 ---
 
